@@ -1,0 +1,53 @@
+.pagina {
+  display: grid;
+  grid-template-areas:
+    "header  header  header"
+    "nav     main    aside"
+    "footer  footer  footer";
+  grid-template-columns: 150px 1fr 150px;
+  grid-template-rows: 80px 1fr 80px;
+  /* grid-template-rows: kies zelf passende waarden */
+
+  text-align: center;
+  height: 100vh;
+}
+
+header{ 
+    grid-area: header; 
+    background-color: aqua;
+}
+
+.avatar {
+    background-color: deeppink;
+    border-radius: 20px;
+}
+
+nav {
+    grid-area: nav;
+    background-color:crimson;
+}
+
+main {
+    grid-area: main;
+    background-color: blueviolet;
+}
+.projecten {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.project {
+  background: #e8ebf5;
+  padding: 16px;
+}
+
+aside {
+    grid-area: aside;
+    background-color: brown;
+}
+
+footer {
+    grid-area: footer;
+    background-color: chartreuse;
+}
