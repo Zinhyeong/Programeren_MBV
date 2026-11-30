@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let naam = "Sarah";
+        let score = 450;
+
+        let zin1 = "Welkom " + naam + ", je score is " + score + " punten!";
+        console.log(zin1);
+
+        let zin2 = "Welkom ".concat(naam, ", je score is ", score, " punten!");
+        console.log(zin2);
+
+        let zin3 = `Welkom ${naam}, je score is ${score} punten!`;
+        console.log(zin3); 
+
+        console.log(zin1 === zin3); //true, makkelijkste manier vind ik toch wel zin1, omdat dat het eerste manier is dat ik heb geleerd.
+        
+    </script>
+</body>
+</html>
