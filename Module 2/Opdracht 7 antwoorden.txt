@@ -1,0 +1,7 @@
+let, const, of var?
+
+1. let - kan variabel/string laten veranderen tijdens gebruik zoals de naam
+2. const - De waarde van PI blijft voor altijd hetzelfde, en mag niet veranderen
+3. let - een teller heeft een let nodig zodat de nummer blijft veranderen en niet vast blijft zoals bij const
+4. const - het huidige jaar dus 2026 moet hetzelfde blijven, en kan gwn veranderd worden per jaar in de script
+5. let - score in een game veranderd vrijwel bijna elk frame oftewel net zoals  teller mag niet vaste variabel zijn
